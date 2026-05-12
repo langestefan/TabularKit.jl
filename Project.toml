@@ -1,0 +1,10 @@
+name = "TabularKit"
+uuid = "a1b3409c-e91c-5928-933d-4eb060183573"
+authors = ["Stefan de Lange <langestefan@msn.com>"]
+version = "0.1.0"
+
+[workspace]
+projects = ["test", "docs"]
+
+[compat]
+julia = "1.10"
