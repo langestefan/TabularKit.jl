@@ -5,6 +5,7 @@ TabularKit = "a1b3409c-e91c-5928-933d-4eb060183573"
 
 [compat]
 Documenter = "1"
+LiveServer = "1.6.0"
 
 [sources]
 TabularKit = {path = ".."}
